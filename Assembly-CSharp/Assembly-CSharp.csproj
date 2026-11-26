@@ -1,0 +1,573 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A71BED6B-D579-4439-93F7-7D16E592B7AA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Assembly-CSharp</RootNamespace>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-DOTween">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-DOTween.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-Felixtensions">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-Felixtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-HaraldTools">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-HaraldTools.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-MenuSystem">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-MenuSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-MoreEfficientCoroutines">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-MoreEfficientCoroutines.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-QuickLog">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-QuickLog.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-Shared">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-SimpleVectorExtensions">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-SimpleVectorExtensions.dll</HintPath>
+    </Reference>
+    <Reference Include="Assembly-WorkflowSO">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Assembly-WorkflowSO.dll</HintPath>
+    </Reference>
+    <Reference Include="Cinemachine">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Cinemachine.dll</HintPath>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\DOTween.dll</HintPath>
+    </Reference>
+    <Reference Include="ExtEvents">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\ExtEvents.dll</HintPath>
+    </Reference>
+    <Reference Include="Facepunch.Steamworks.Win64">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Facepunch.Steamworks.Win64.dll</HintPath>
+    </Reference>
+    <Reference Include="netstandard">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\netstandard.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.OdinInspector.Attributes">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Sirenix.OdinInspector.Attributes.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Sirenix.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="Sirenix.Utilities">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Sirenix.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="spine-csharp">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\spine-csharp.dll</HintPath>
+    </Reference>
+    <Reference Include="spine-unity">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\spine-unity.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.AIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.TilemapModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>S:\SteamLibrary\steamapps\common\CelSector\CelSector_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AchievementDoorTrigger.cs" />
+    <Compile Include="AchievementManager.cs" />
+    <Compile Include="AchievementSO.cs" />
+    <Compile Include="AdjustTimeScale.cs" />
+    <Compile Include="AI_Dog.cs" />
+    <Compile Include="AI_Flyer.cs" />
+    <Compile Include="AI_MoveTowards.cs" />
+    <Compile Include="AI_Walker.cs" />
+    <Compile Include="AllDestroyedTrigger.cs" />
+    <Compile Include="AmmoComponent.cs" />
+    <Compile Include="AmmoCurrentAndMax.cs" />
+    <Compile Include="AmmoRefill.cs" />
+    <Compile Include="AmmoReplenisher.cs" />
+    <Compile Include="AnimationEvent.cs" />
+    <Compile Include="AnimatorParameterSetter_Bool.cs" />
+    <Compile Include="AnimatorParameterSetter_Float.cs" />
+    <Compile Include="AnimatorSynchronizer.cs" />
+    <Compile Include="ApplicationStateManager.cs" />
+    <Compile Include="ApplicationUtils.cs" />
+    <Compile Include="AttackableSpawner.cs" />
+    <Compile Include="AttackableSpawnerGraphics.cs" />
+    <Compile Include="Attribute.cs" />
+    <Compile Include="AudioSource2D.cs" />
+    <Compile Include="BarHeightOverride.cs" />
+    <Compile Include="BC7Page.cs" />
+    <Compile Include="BirthingComponent.cs" />
+    <Compile Include="BlendShapeComponent.cs" />
+    <Compile Include="BlendShapeSizeFromStatusEffectComponent.cs" />
+    <Compile Include="BloodParticleHaver.cs" />
+    <Compile Include="BoolSOControlBehaviour.cs" />
+    <Compile Include="BoolSOControlClip.cs" />
+    <Compile Include="BoolSOControlTrack.cs" />
+    <Compile Include="Bool_StateListener.cs" />
+    <Compile Include="Bool_StateListenerList.cs" />
+    <Compile Include="Bullet.cs" />
+    <Compile Include="CameraTargetController.cs" />
+    <Compile Include="CameraZoomToggler.cs" />
+    <Compile Include="CharacterAnimationComponent.cs" />
+    <Compile Include="CharacterFlipComponent.cs" />
+    <Compile Include="CharacterID.cs" />
+    <Compile Include="CharacterPuppetAimBoneComponent.cs" />
+    <Compile Include="CharacterPuppetBlinkingComponent.cs" />
+    <Compile Include="CharacterPuppetColorComponent.cs" />
+    <Compile Include="CharacterPuppetConfig.cs" />
+    <Compile Include="CharacterPuppetConfigHolder.cs" />
+    <Compile Include="CharacterPuppetPartComponent.cs" />
+    <Compile Include="CheatTeleporterNumber.cs" />
+    <Compile Include="ClothingHaver.cs" />
+    <Compile Include="ClothingPiece.cs" />
+    <Compile Include="ClothingPieceSO.cs" />
+    <Compile Include="CollisionComponent.cs" />
+    <Compile Include="ColorByAmmoPool.cs" />
+    <Compile Include="ColorSlot.cs" />
+    <Compile Include="Comment.cs" />
+    <Compile Include="ComponentExtensions_Entity.cs" />
+    <Compile Include="ConstantStatusEffectApplier.cs" />
+    <Compile Include="CorruptionComponent.cs" />
+    <Compile Include="CorruptionEffectFeature.cs" />
+    <Compile Include="CorruptionEffectPass.cs" />
+    <Compile Include="CustomEquipableManager.cs" />
+    <Compile Include="CycleActiveChild.cs" />
+    <Compile Include="CycleAmbienceInteractable.cs" />
+    <Compile Include="CycleMusicInteractable.cs" />
+    <Compile Include="Damageable.cs" />
+    <Compile Include="DeathParticleHaver.cs" />
+    <Compile Include="DeathPitHazard.cs" />
+    <Compile Include="DefaultLanguageManager.cs" />
+    <Compile Include="DialogueCharacterData.cs" />
+    <Compile Include="DifficultyManager.cs" />
+    <Compile Include="DifficultyMode.cs" />
+    <Compile Include="DifficultyProfile.cs" />
+    <Compile Include="DifficultyText.cs" />
+    <Compile Include="DifficultyTiming.cs" />
+    <Compile Include="Dropdown_Language.cs" />
+    <Compile Include="Droplet.cs" />
+    <Compile Include="Editor_InlineEditor.cs" />
+    <Compile Include="Editor_LevelPostProcessListener.cs" />
+    <Compile Include="Editor_SetPositionConstraintToHeadAutomatically.cs" />
+    <Compile Include="EggSackComponent.cs" />
+    <Compile Include="Entity.cs" />
+    <Compile Include="EntityContainerUtils.cs" />
+    <Compile Include="EntityRagdollRigidbody.cs" />
+    <Compile Include="EntitySpawner.cs" />
+    <Compile Include="Equipable.cs" />
+    <Compile Include="EquipableColor.cs" />
+    <Compile Include="EquipablePart.cs" />
+    <Compile Include="EquipablePartTextureVariant.cs" />
+    <Compile Include="EquipablePartTypeVariant.cs" />
+    <Compile Include="EquipableSelection.cs" />
+    <Compile Include="EquipableSlot.cs" />
+    <Compile Include="EquipableUtils.cs" />
+    <Compile Include="Event_EnemySpawning.cs" />
+    <Compile Include="ExtPositionConstraint.cs" />
+    <Compile Include="FakeTransition.cs" />
+    <Compile Include="FinalBossFight.cs" />
+    <Compile Include="FitCanvasToCamera.cs" />
+    <Compile Include="FlickeringLight.cs" />
+    <Compile Include="FlipX.cs" />
+    <Compile Include="FloatGO_As_Text.cs" />
+    <Compile Include="Float_StateListener.cs" />
+    <Compile Include="FollowBoneWithBone.cs" />
+    <Compile Include="FootstepsHaver.cs" />
+    <Compile Include="FootstepSurface.cs" />
+    <Compile Include="Force.cs" />
+    <Compile Include="ForceCanvasScaleToDefaultFullscreen.cs" />
+    <Compile Include="ForceHandler.cs" />
+    <Compile Include="ForceHandler_Pusher.cs" />
+    <Compile Include="GalleryAnimationManager.cs" />
+    <Compile Include="GalleryBackgrounds.cs" />
+    <Compile Include="GalleryCameras.cs" />
+    <Compile Include="GalleryCursorManager.cs" />
+    <Compile Include="GalleryUnlockManager.cs" />
+    <Compile Include="GameObjectExtensions_Entity.cs" />
+    <Compile Include="GameObjectUtils.cs" />
+    <Compile Include="GamepadAimLineComponent.cs" />
+    <Compile Include="GamepadCursorHider.cs" />
+    <Compile Include="GameStateManager.cs" />
+    <Compile Include="GeneMixer.cs" />
+    <Compile Include="GenerationalGeneMixer.cs" />
+    <Compile Include="GenesSO.cs" />
+    <Compile Include="GlobalLightLevelCycler.cs" />
+    <Compile Include="GunHoldAnimationComponent.cs" />
+    <Compile Include="GunSpriteToEntityTagStringSOKVP.cs" />
+    <Compile Include="GunView.cs" />
+    <Compile Include="HitboxPoint.cs" />
+    <Compile Include="HitboxPointHitbox.cs" />
+    <Compile Include="HitmarkerManager.cs" />
+    <Compile Include="HUD_AmmoColor.cs" />
+    <Compile Include="HUD_AmmoCurrent.cs" />
+    <Compile Include="HUD_AmmoReserve.cs" />
+    <Compile Include="HUD_CursorAmmoWarning.cs" />
+    <Compile Include="HUD_Inventory.cs" />
+    <Compile Include="HUD_WeaponSelect.cs" />
+    <Compile Include="HUD_WeaponSelect_Slot.cs" />
+    <Compile Include="HUD_WeaponSelect_SlotContainer.cs" />
+    <Compile Include="Hurtbox.cs" />
+    <Compile Include="HypnoSwirl.cs" />
+    <Compile Include="IdleWander.cs" />
+    <Compile Include="IEntityContainer.cs" />
+    <Compile Include="IForce.cs" />
+    <Compile Include="IKnockbackable.cs" />
+    <Compile Include="ImpregnationEvent.cs" />
+    <Compile Include="IndicatorConfig.cs" />
+    <Compile Include="Ino_FadeCanvasGroup.cs" />
+    <Compile Include="Ino_FadeImage.cs" />
+    <Compile Include="Ino_Float_LerpScale.cs" />
+    <Compile Include="Ino_PunchPosition.cs" />
+    <Compile Include="Ino_Vibrate.cs" />
+    <Compile Include="InputKeyListener.cs" />
+    <Compile Include="InputListener.cs" />
+    <Compile Include="InputManager.cs" />
+    <Compile Include="InspectorStateMachine.cs" />
+    <Compile Include="Interactable.cs" />
+    <Compile Include="InteractableMultiSwitch.cs" />
+    <Compile Include="InteractComponent.cs" />
+    <Compile Include="InteractPickupable.cs" />
+    <Compile Include="InverseMaskImage.cs" />
+    <Compile Include="IPickupAction.cs" />
+    <Compile Include="Item.cs" />
+    <Compile Include="ITransitionAnimation.cs" />
+    <Compile Include="ITranslatable.cs" />
+    <Compile Include="KnockbackRequest.cs" />
+    <Compile Include="Knockdownable.cs" />
+    <Compile Include="Label_Price.cs" />
+    <Compile Include="LightBarReader.cs" />
+    <Compile Include="LightSensorHazard.cs" />
+    <Compile Include="LocalizationRuntime.cs" />
+    <Compile Include="LookAt2D.cs" />
+    <Compile Include="LootTable.cs" />
+    <Compile Include="Macro_ResetDepth.cs" />
+    <Compile Include="Menu_CharacterCustomization.cs" />
+    <Compile Include="Menu_CharacterCustomization_ColorPicker.cs" />
+    <Compile Include="Menu_CharacterCustomization_TabButton.cs" />
+    <Compile Include="Menu_Gallery_AnimationControlButton.cs" />
+    <Compile Include="Menu_Gallery_AnimationControlButtons.cs" />
+    <Compile Include="Menu_Gallery_ClothingStateButton.cs" />
+    <Compile Include="Menu_Gallery_ClothingStateButtons.cs" />
+    <Compile Include="Menu_Gallery_EnemySelectionButton.cs" />
+    <Compile Include="Menu_Gallery_EnemySelectionButtons.cs" />
+    <Compile Include="Menu_Gallery_OutfitSelectionButtons.cs" />
+    <Compile Include="Menu_ScoreBoard.cs" />
+    <Compile Include="MinMaxSlider.cs" />
+    <Compile Include="MoneyPopup.cs" />
+    <Compile Include="MousePositionTracker.cs" />
+    <Compile Include="MovementComponent.cs" />
+    <Compile Include="Nanachine\Condition.cs" />
+    <Compile Include="Nanachine\Condition_AnimationDonePlaying.cs" />
+    <Compile Include="Nanachine\Condition_ANY_ALL.cs" />
+    <Compile Include="Nanachine\Condition_BoolComparison.cs" />
+    <Compile Include="Nanachine\Condition_FloatComparison.cs" />
+    <Compile Include="Nanachine\Condition_IsTimeOfDay.cs" />
+    <Compile Include="Nanachine\Condition_RangeComparison.cs" />
+    <Compile Include="Nanachine\Condition_Timer.cs" />
+    <Compile Include="Nanachine\Operator.cs" />
+    <Compile Include="Nanachine\State.cs" />
+    <Compile Include="Nanachine\StateMachine.cs" />
+    <Compile Include="Nanachine\Transition.cs" />
+    <Compile Include="NavAreaMask.cs" />
+    <Compile Include="NavMeshAgent2D.cs" />
+    <Compile Include="NavMeshAgentFacingComponent.cs" />
+    <Compile Include="NoiseManager.cs" />
+    <Compile Include="ObjectScalling.cs" />
+    <Compile Include="OnAllDestroyed.cs" />
+    <Compile Include="OnCollisionEnter2DRelay.cs" />
+    <Compile Include="OnCollisionExit2DRelay.cs" />
+    <Compile Include="OnCollisionStay2DRelay.cs" />
+    <Compile Include="OnObjectsStateCheck.cs" />
+    <Compile Include="OnPlayerEnterExit.cs" />
+    <Compile Include="OnPlayerEnterExit_AddRemoveStatusEffect.cs" />
+    <Compile Include="OnTriggerEnter2DRelay.cs" />
+    <Compile Include="OnTriggerExit2DRelay.cs" />
+    <Compile Include="OnTriggerStay2DRelay.cs" />
+    <Compile Include="OutfitSlot.cs" />
+    <Compile Include="OverlayManager_Woman_Hair.cs" />
+    <Compile Include="Paralax.cs" />
+    <Compile Include="PawnEyeColorSO.cs" />
+    <Compile Include="PhysicsFollow.cs" />
+    <Compile Include="Pickup.cs" />
+    <Compile Include="Pickupable.cs" />
+    <Compile Include="PickupAction_AddEquipables.cs" />
+    <Compile Include="PickupAction_AddKeycard.cs" />
+    <Compile Include="PickupAction_ReduceCorruption.cs" />
+    <Compile Include="PickupAction_RepairClothing.cs" />
+    <Compile Include="PickupAction_RestoreAmmo.cs" />
+    <Compile Include="Pickuper.cs" />
+    <Compile Include="Platform_AppearDisappear.cs" />
+    <Compile Include="PlayerAnimationComponent.cs" />
+    <Compile Include="PlayerCheckpointComponent.cs" />
+    <Compile Include="PlayerFlippingComponent.cs" />
+    <Compile Include="PlayerInputComponent.cs" />
+    <Compile Include="PlayerInputSchemeSetter.cs" />
+    <Compile Include="PlayerPartGraphicsComponent.cs" />
+    <Compile Include="PlayerSlotGraphicsComponent.cs" />
+    <Compile Include="PlayerStatusEffectGraphicsComponent.cs" />
+    <Compile Include="PlayerWeaponComponent.cs" />
+    <Compile Include="PositionLocker.cs" />
+    <Compile Include="PositionZeroLocker.cs" />
+    <Compile Include="PostFXBrightnessSetter.cs" />
+    <Compile Include="PregnancyTimeMultiplierHaver.cs" />
+    <Compile Include="PreplacedEnemySpawner.cs" />
+    <Compile Include="PresetListener.cs" />
+    <Compile Include="PresetListener_SetActive.cs" />
+    <Compile Include="PriceHaver.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ProximityActivate.cs" />
+    <Compile Include="Purchaseable.cs" />
+    <Compile Include="PurchaseComponent.cs" />
+    <Compile Include="Puzzle_ClothingPercentageCheck.cs" />
+    <Compile Include="Puzzle_EggSpawnDefense.cs" />
+    <Compile Include="Puzzle_MovingGas.cs" />
+    <Compile Include="Puzzle_Password.cs" />
+    <Compile Include="Puzzle_StatusEffectScanner.cs" />
+    <Compile Include="RagdollTester.cs" />
+    <Compile Include="RampAsset.cs" />
+    <Compile Include="RandomAudioPlayer.cs" />
+    <Compile Include="RandomizeAnimationClip.cs" />
+    <Compile Include="RandomizeAnimationProgress.cs" />
+    <Compile Include="RandomizeAnimationSpeed.cs" />
+    <Compile Include="RangeTrigger.cs" />
+    <Compile Include="Rapeable.cs" />
+    <Compile Include="Raper.cs" />
+    <Compile Include="RaperEntityIdComparison.cs" />
+    <Compile Include="Readme.cs" />
+    <Compile Include="RecoilComponent.cs" />
+    <Compile Include="RectTrigger.cs" />
+    <Compile Include="RespawnAndAssignMonsterAfterDelay.cs" />
+    <Compile Include="RewardComponent.cs" />
+    <Compile Include="RoomToggler.cs" />
+    <Compile Include="SandboxHazard.cs" />
+    <Compile Include="SandboxReset.cs" />
+    <Compile Include="SandboxWarningLight.cs" />
+    <Compile Include="SanityChangeFromSexBehaviour.cs" />
+    <Compile Include="SaveManager.cs" />
+    <Compile Include="SceneTransition.cs" />
+    <Compile Include="Scrapper.cs" />
+    <Compile Include="ScrapPile.cs" />
+    <Compile Include="ScreenEffect_Corruption.cs" />
+    <Compile Include="ScreenEffect_DizzyCA.cs" />
+    <Compile Include="ScreenEffect_Fade.cs" />
+    <Compile Include="ScreenEffect_FisheyeZoom.cs" />
+    <Compile Include="ScreenEffect_Flash.cs" />
+    <Compile Include="ScreenEffect_PostFXWeight.cs" />
+    <Compile Include="ScreenPuncher.cs" />
+    <Compile Include="ScrollTextureOverTime.cs" />
+    <Compile Include="Selectable.cs" />
+    <Compile Include="SelectableNavigationSetter.cs" />
+    <Compile Include="SetActiveIfFloatAboveZero.cs" />
+    <Compile Include="SexAct.cs" />
+    <Compile Include="SexAnimatorHelperScript.cs" />
+    <Compile Include="SexPuppetComponent.cs" />
+    <Compile Include="SexSequence.cs" />
+    <Compile Include="SexSequencePart.cs" />
+    <Compile Include="ShadowCaster2DCreator.cs" />
+    <Compile Include="Shitscript.cs" />
+    <Compile Include="ShootingComponent.cs" />
+    <Compile Include="ShootingTarget.cs" />
+    <Compile Include="SimpleActivenessStatemachine.cs" />
+    <Compile Include="SimpleCharacterMotor.cs" />
+    <Compile Include="SimpleSpawnCard.cs" />
+    <Compile Include="SkeletonGraphicPlayAnimationAtEvent.cs" />
+    <Compile Include="SkeletonTintSetter.cs" />
+    <Compile Include="SlotsAndColor.cs" />
+    <Compile Include="SmackDizzyFeature.cs" />
+    <Compile Include="SmackDizzyPass.cs" />
+    <Compile Include="SpawnCard.cs" />
+    <Compile Include="SpawnCategory.cs" />
+    <Compile Include="SpawnDirectorSimple.cs" />
+    <Compile Include="SpawnDirector_Scrap.cs" />
+    <Compile Include="SpawnEffect.cs" />
+    <Compile Include="SpawnerAttackHandler.cs" />
+    <Compile Include="SpawnMultipleInRandomRangeAroundPoint.cs" />
+    <Compile Include="SpawnPoint.cs" />
+    <Compile Include="SpeciesAndStrength.cs" />
+    <Compile Include="SpeciesCompositionSO.cs" />
+    <Compile Include="SpeciesMixer.cs" />
+    <Compile Include="SpeciesSO.cs" />
+    <Compile Include="SpineAtlasOverrideManager.cs" />
+    <Compile Include="SpineAtlasOverrider2.cs" />
+    <Compile Include="SpineEventHandler.cs" />
+    <Compile Include="SpineEventListener.cs" />
+    <Compile Include="SpineMenuAnimator.cs" />
+    <Compile Include="SpineSkinSetter.cs" />
+    <Compile Include="SpineSlotDisabler.cs" />
+    <Compile Include="Spine\Unity\Examples\BoneLocalOverride.cs" />
+    <Compile Include="Spine\Unity\Examples\OutlineSkeletonGraphic.cs" />
+    <Compile Include="Spine\Unity\Examples\RenderCombinedMesh.cs" />
+    <Compile Include="Spine\Unity\Examples\RenderExistingMesh.cs" />
+    <Compile Include="Spine\Unity\Examples\RootMotionDeltaCompensation.cs" />
+    <Compile Include="Spine\Unity\Examples\SetRigidbodySolverIterations.cs" />
+    <Compile Include="Spine\Unity\Examples\SkeletonGraphicMirror.cs" />
+    <Compile Include="Spine\Unity\Examples\SlotTintBlackFollower.cs" />
+    <Compile Include="Spine\Unity\Prototyping\SkeletonColorInitialize.cs" />
+    <Compile Include="Spine\Unity\Prototyping\SpineEventUnityHandler.cs" />
+    <Compile Include="Spine\Unity\SkeletonAnimationFixedTimestep.cs" />
+    <Compile Include="Spine_InitialCombinedSkin.cs" />
+    <Compile Include="Spine_StringCreator.cs" />
+    <Compile Include="SplashScroll.cs" />
+    <Compile Include="SporeCloudEffect.cs" />
+    <Compile Include="SprintingComponent.cs" />
+    <Compile Include="SprintingGunView.cs" />
+    <Compile Include="SpriteBrownOutComponent.cs" />
+    <Compile Include="SpriteOverrideManager.cs" />
+    <Compile Include="StaminaHaver.cs" />
+    <Compile Include="StateListener_Color.cs" />
+    <Compile Include="StateListener_Color_Tinted.cs" />
+    <Compile Include="StateMachineEvent.cs" />
+    <Compile Include="State_Chase.cs" />
+    <Compile Include="State_ChaseFacehuggerBig.cs" />
+    <Compile Include="State_FlyTowards.cs" />
+    <Compile Include="State_Pounce.cs" />
+    <Compile Include="Station_CharacterCustomization.cs" />
+    <Compile Include="StatPopup.cs" />
+    <Compile Include="StatPopupComponent.cs" />
+    <Compile Include="StatusEffectHaver.cs" />
+    <Compile Include="StatusEffects\AddAndRemove.cs" />
+    <Compile Include="StatusEffects\IStatusEffectAction.cs" />
+    <Compile Include="StatusEffects\ModifyAttribute.cs" />
+    <Compile Include="StatusEffects\ModifyAttributeIntermittently.cs" />
+    <Compile Include="StatusEffects\ModifyAttributeTieredByDuration.cs" />
+    <Compile Include="StatusEffects\OvertimeChange.cs" />
+    <Compile Include="StatusEffects\StatusEffect.cs" />
+    <Compile Include="StatusEffects\TickingChange.cs" />
+    <Compile Include="StatusIndicator.cs" />
+    <Compile Include="StatusIndicatorHaver.cs" />
+    <Compile Include="SteamManager.cs" />
+    <Compile Include="StimulationComponent.cs" />
+    <Compile Include="StruggleComponent.cs" />
+    <Compile Include="StruggleEnemyHealthBarComponent.cs" />
+    <Compile Include="SurrenderComponent.cs" />
+    <Compile Include="Teleporter.cs" />
+    <Compile Include="TextMeshProUGUI_Localized.cs" />
+    <Compile Include="TextureSlot.cs" />
+    <Compile Include="Text_FloatSO.cs" />
+    <Compile Include="Text_FloatSOAsCurrency.cs" />
+    <Compile Include="ThrustStartSfxSelector.cs" />
+    <Compile Include="TilemapAreaLightEncapsulator.cs" />
+    <Compile Include="TilemapCollisionGenerator.cs" />
+    <Compile Include="TilemapDungeonGenerator.cs" />
+    <Compile Include="TilemapForegroundGenerator.cs" />
+    <Compile Include="TimescaleEffectManager.cs" />
+    <Compile Include="TimescaleManager.cs" />
+    <Compile Include="ToggleFlicker.cs" />
+    <Compile Include="TransformExtensions_Entity.cs" />
+    <Compile Include="TransitionAnimation_Fade.cs" />
+    <Compile Include="TransitionAnimation_SquareCutout.cs" />
+    <Compile Include="TransitionAnimation_VerticalCurtains.cs" />
+    <Compile Include="TypeSlot.cs" />
+    <Compile Include="UIHelper.cs" />
+    <Compile Include="UI_Bar.cs" />
+    <Compile Include="UI_Console.cs" />
+    <Compile Include="UI_ConsoleMessage.cs" />
+    <Compile Include="UI_Crosshair.cs" />
+    <Compile Include="UI_DifficultySettings.cs" />
+    <Compile Include="UI_DummyDPSCounter.cs" />
+    <Compile Include="UI_HardRunIndicator.cs" />
+    <Compile Include="UI_MainMenuDifficulty.cs" />
+    <Compile Include="UI_NewRunDifficulty.cs" />
+    <Compile Include="UI_PersistentPickupables.cs" />
+    <Compile Include="UI_PlayerStruggleComponent.cs" />
+    <Compile Include="UI_PopupConverter_AmmoPickup.cs" />
+    <Compile Include="UI_PopupConverter_EquipablePickup.cs" />
+    <Compile Include="UI_PopupConverter_Keycard.cs" />
+    <Compile Include="UI_PopupFactory.cs" />
+    <Compile Include="UI_Popup_Popup.cs" />
+    <Compile Include="UI_ProgressBar.cs" />
+    <Compile Include="UI_ProgressBar_FloatGONew.cs" />
+    <Compile Include="UI_ScreenFade.cs" />
+    <Compile Include="UI_SpawnerCounter.cs" />
+    <Compile Include="UI_SpawnerWarning.cs" />
+    <Compile Include="UI_StatusEffectElement.cs" />
+    <Compile Include="UI_StatusEffects.cs" />
+    <Compile Include="UI_Timer.cs" />
+    <Compile Include="UI_VirginRunIndicator.cs" />
+    <Compile Include="UnityEngine\InputSystem\PlayerInputActions.cs" />
+    <Compile Include="UnityEventManager.cs" />
+    <Compile Include="UnityTemplateProjects\SimpleCameraController.cs" />
+    <Compile Include="VariableManager.cs" />
+    <Compile Include="VCamZoomMultiplier.cs" />
+    <Compile Include="Waterfall.cs" />
+    <Compile Include="Weapon.cs" />
+    <Compile Include="WorldSpaceBarPlacement.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
